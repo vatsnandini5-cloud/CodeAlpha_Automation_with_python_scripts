@@ -1,0 +1,7 @@
+Hello, this is a test file.
+Contact us at support@example.com for help.
+You can also reach out to john.doe123@work-place.org or jane_doe@gmail.com.
+Follow up with sales@company.co.uk if needed.
+Invalid emails like @placeholder.com, test@.com, or test@gmail should not be caught.
+Multiple emails on one line: admin@site.com, developer@site.com.
+Dublicate email: support@example.com.
